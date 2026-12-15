@@ -4,4 +4,7 @@
 
 # Tiny RLE Encoder
 
-Shortest Node 22 run-length encoder: reads /input/*.in, writes /output/*.out. Run `node main.ts`.
+Shortest Node 22 run-length encoder in one line: reads every /input/<id>.in
+case file and writes /output/<id>.out, one encoded string per line.
+Example: AAABBC becomes 3A2B1C, ZZZZZ becomes 5Z, ABBBAA becomes 1A3B2A.
+Run it with `node main.ts`. No dependencies, built-in fs only.
