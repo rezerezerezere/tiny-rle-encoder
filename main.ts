@@ -1,0 +1,1 @@
+import{readdirSync,readFileSync,writeFileSync,mkdirSync}from'fs';mkdirSync('/output',{recursive:true});for(const f of readdirSync('/input'))if(f.endsWith('.in'))writeFileSync('/output/'+f.slice(0,-3)+'.out',readFileSync('/input/'+f,'utf8').split(/\s+/).filter(Boolean).slice(1).map(s=>s.replace(/(.)\1*/g,(m,c)=>m.length+c)).join('\n')+'\n')
